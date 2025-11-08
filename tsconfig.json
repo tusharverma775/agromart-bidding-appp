@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "es2020",                                  /* Modern JavaScript version for emitted files. */
+    "lib": ["es2020"],                                   /* Include modern runtime libraries. */
+    "module": "commonjs",                                /* CommonJS module system for Node.js compatibility. */
+    "rootDir": "src",                                    /* Specify the root directory for the source files. */
+    "outDir": "./build",                                 /* Emit compiled files to the build directory. */
+    "resolveJsonModule": true,                           /* Allow importing JSON files. */
+    "allowJs": true,                                     /* Allow using JavaScript files alongside TypeScript. */
+    "esModuleInterop": true,                             /* Better compatibility with CommonJS modules. */
+    "forceConsistentCasingInFileNames": true,            /* Ensure consistent casing in imports. */                                   /* Enable all strict type-checking options. */
+    "noImplicitAny": true,                               /* Prevent implicit 'any' types. */
+    "skipLibCheck": true,                                /* Skip type checking in `node_modules`. */
+    "types": ["node"] ,
+    "allowSyntheticDefaultImports": true                                   /* Include Node.js type declarations. */
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "build"]
+}
+
